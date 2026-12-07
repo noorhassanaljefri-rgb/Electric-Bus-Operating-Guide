@@ -733,6 +733,5 @@ window.S = [
   list:[["Respect high voltage","احترم الجهد العالي"],["Watch the battery SOC","راقب نسبة الشحن"],["Never open doors while moving","لا تفتح الأبواب أثناء الحركة"],["Stop at red warnings","توقف عند التحذيرات الحمراء"]]},
 
 {c:15,L:"end",
-  t:["Thank you","شكراً لكم"],
-  credits:[[["Project Manager","مدير المشروع"],"Mohamed Said Al-Khahtani","محمد سعيد القحطاني"],[["Deputy Project Manager","نائب مدير المشروع"],"Sami Idriss","سامي إدريس"]]}
+  t:["Thank you","شكراً لكم"]}
 ];
