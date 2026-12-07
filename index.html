@@ -561,9 +561,9 @@ button.card{cursor:pointer}
 <div class="cap" id="cap" hidden></div>
 
 
-<script src="icons.js?v=2"></script>
-<script src="imgmap.js?v=2"></script>
-<script src="data.js?v=2"></script>
+<script src="icons.js?v=3"></script>
+<script src="imgmap.js?v=3"></script>
+<script src="data.js?v=3"></script>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -646,7 +646,7 @@ pass:s=>`<div class="wrap">${two(s,head(s)+`<div class="tabs rv" style="--i:3">$
 divider:s=>{const n=SRC.filter(x=>x.c===s.c).length,im=chapImg(s.c);return `${im?`<div class="bgimg" style="background-image:url('${im}')"></div>`:''}<div class="bgshade"></div><div class="wrap" style="align-items:flex-start;gap:18px"><div class="dnum rv" style="--i:0">${String(s.c+1).padStart(2,'0')}</div><h2 class="dtt rv" style="--i:1">${T(s.t)}</h2><div class="dline"></div></div>`},
 kpis:s=>`<div class="wrap">${head(s)}<div class="kgrid">${s.k.map((q,k)=>`<div class="kp rv" style="--i:${k+3}"><span class="ki">${I(q[4])}</span><div class="kn${String(q[0]).length>6?' l':''}">${q[0]}<small>${q[1]}</small></div><div class="kl">${T([q[2],q[3]])}</div></div>`).join('')}</div></div>`,
 chart:s=>{const tot=s.bars.reduce((a,b)=>a+b[2],0),mx=s.max||Math.max(...s.bars.map(b=>b[2]));const side=s.side?s.side.map((x,k)=>`<div class="${k||String(x[0]).length>4?'n2':'n'}"${!k&&String(x[0]).length>4?' style="border:0;margin:0;padding:0"':''}>${x[0]}</div><div class="unit">${T(x[1])}</div>`).join(''):`<div class="n num2" data-to="${tot}">${tot}</div><div class="unit">${T(['mandatory checks','فحصاً إلزامياً'])}</div><div class="n2">${s.bars.length}</div><div class="unit">${T(['inspection areas','مجالات للفحص'])}</div>`;return `<div class="wrap">${head(s)}<div class="chartw"><div class="bars">${s.bars.map((b,k)=>`<div class="bar rv" style="--i:${k+3}"><div class="bl">${T([b[0],b[1]])}</div><div class="bt"><i data-w="${b[2]/mx*100}"></i></div><div class="bv">${b[3]||b[2]}</div></div>`).join('')}</div><div class="tot rv" style="--i:4">${side}</div></div>${note(s,12)}</div>`},
-end:s=>`<div class="wrap">${IMG(s.im)?`<img class="rv" style="--i:0;width:min(130px,30vw);border-radius:16px;box-shadow:0 30px 60px -20px #000" src="${IMG(s.im)}" alt="Jeddah Buses thank-you card">`:''}<h2 class="ty rv" style="--i:1">${T(s.t)}</h2><p class="sub rv" style="--i:2">${T(['Prepared under the supervision of','أُعد تحت إشراف'])}</p><div class="cred">${s.credits.map((c,k)=>`<div class="cr rv" style="--i:${k+3}"><small>${T(c[0])}</small><b>${T([c[1],c[2]])}</b></div>`).join('')}</div><div class="cta rv" style="--i:9;justify-content:center"><button class="btn" data-go="0">${I('refresh')}<span class="inl">${T(['Back to the start','العودة إلى البداية'])}</span></button><button class="btn g" data-ov>${I('grid')}<span class="inl">${T(['All slides','جميع الشرائح'])}</span></button></div></div>`
+end:s=>`<div class="wrap">${IMG(s.im)?`<img class="rv" style="--i:0;width:min(130px,30vw);border-radius:16px;box-shadow:0 30px 60px -20px #000" src="${IMG(s.im)}" alt="Jeddah Buses thank-you card">`:''}<h2 class="ty rv" style="--i:1">${T(s.t)}</h2>${s.credits?`<p class="sub rv" style="--i:2">${T(['Prepared under the supervision of','أُعد تحت إشراف'])}</p><div class="cred">${s.credits.map((c,k)=>`<div class="cr rv" style="--i:${k+3}"><small>${T(c[0])}</small><b>${T([c[1],c[2]])}</b></div>`).join('')}</div>`:''}<div class="cta rv" style="--i:9;justify-content:center"><button class="btn" data-go="0">${I('refresh')}<span class="inl">${T(['Back to the start','العودة إلى البداية'])}</span></button><button class="btn g" data-ov>${I('grid')}<span class="inl">${T(['All slides','جميع الشرائح'])}</span></button></div></div>`
 };
 
 /* small visuals */
