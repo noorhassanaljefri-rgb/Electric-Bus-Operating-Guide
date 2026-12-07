@@ -734,6 +734,5 @@ window.S = [
 
 {c:15,L:"end",
   t:["Thank you","شكراً لكم"],
-  credits:[[["Project Manager","مدير المشروع"],"Mohamed Said Al-Khahtani","محمد سعيد القحطاني"],[["Deputy Project Manager","نائب مدير المشروع"],"Sami Idriss","سامي إدريس"]],
-  team:[["Hassan N Ramadhan","حسن ن. رمضان"],["Yasser Altakrony","ياسر التكروني"],["Mishari K Al-mousa","مشاري خ. الموسى"]]}
+  credits:[[["Project Manager","مدير المشروع"],"Mohamed Said Al-Khahtani","محمد سعيد القحطاني"],[["Deputy Project Manager","نائب مدير المشروع"],"Sami Idriss","سامي إدريس"]]}
 ];
